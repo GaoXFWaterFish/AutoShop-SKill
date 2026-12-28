@@ -1,0 +1,24 @@
+{
+  "outputs": {
+    "FB": "fb",
+    "FC": "fc",
+    "ST": "structure",
+    "全局变量": "global",
+    "SBR": "global"
+  },
+  "columns": {
+    "fb": ["序号", "类别", "名称", "数据类型", "隐藏初始值", "初始值", "掉电保持", "注释"],
+    "fc": ["序号", "类别", "名称", "数据类型", "注释"],
+    "structure": ["序号", "成员变量名", "数据类型", "注释"],
+    "global": ["序号", "变量名", "数据类型", "隐藏初始值", "初始值", "掉电保持", "网络公开", "注释", "软元件地址"]
+  },
+  "profiles": {
+    "gbk-csv": {"encoding": "gbk", "delimiter": ",", "line_end": "\r\n"},
+    "utf16-tab": {"encoding": "utf-16-le", "bom_hex": "fffe", "delimiter": "\t", "line_end": "\r\n"}
+  },
+  "default_profile": "gbk-csv",
+  "default_structure_trailing_empty": false,
+  "pin_aliases": {"IN": "IN", "OUT": "OUT", "IN_OUT": "INOUT", "INOUT": "INOUT", "VAR": "VAR"},
+  "attributes": ["隐藏初始值", "初始值", "掉电保持", "网络公开", "软元件地址"],
+  "attribute_values": {"网络公开": ["", "私有", "公有"], "掉电保持": ["", "不保持", "保持"]}
+}
